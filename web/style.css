@@ -1,0 +1,59 @@
+body {
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.skill-card {
+  background: #fff;
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+  cursor: default;
+}
+.skill-card:hover {
+  transform: scale(1.1);
+  background-color: #0d6efd;
+  color: white;
+}
+
+.project-card, .carousel-item img {
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.project-card:hover, .carousel-item img:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.timeline-item h5 {
+  font-weight: 600;
+}
+
+section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.animate__fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+  animation-delay: 0.2s;
+}
+
+.animate__fade-in-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
